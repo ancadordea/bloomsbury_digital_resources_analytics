@@ -1,0 +1,10 @@
+product_id,product_name,platform,subject_code,list_price_gbp
+PRD001,Bloomsbury History Primary Sources,Platform A,HIS,10000
+PRD002,Bloomsbury Literary Studies,Platform B,LIT,12000
+PRD003,Drama Online,Platform C,PER,15000
+PRD004,Bloomsbury Religion in History,Platform A,REL,9000
+PRD005,Bloomsbury Philosophy Library,Platform B,PHA,11000
+PRD006,Classical Studies Archive,Platform C,MED,13000
+PRD007,Fashion Central,Platform D,FAS,16000
+PRD008,Screen Studies,Platform D,FIL,14000
+PRD009,Anthropology Online,Platform A,ANT,8000

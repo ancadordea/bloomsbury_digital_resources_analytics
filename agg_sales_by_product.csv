@@ -1,0 +1,10 @@
+product_id,amount_gbp,product_name,platform
+PRD003,1022742.48,Drama Online,Platform C
+PRD006,984027.6,Classical Studies Archive,Platform C
+PRD007,960444.15,Fashion Central,Platform D
+PRD008,954630.48,Screen Studies,Platform D
+PRD002,747718.4,Bloomsbury Literary Studies,Platform B
+PRD005,707064.35,Bloomsbury Philosophy Library,Platform B
+PRD004,619689.83,Bloomsbury Religion in History,Platform A
+PRD001,612904.87,Bloomsbury History Primary Sources,Platform A
+PRD009,546168.57,Anthropology Online,Platform A

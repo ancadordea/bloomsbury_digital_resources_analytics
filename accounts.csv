@@ -1,0 +1,301 @@
+account_id,account_name,account_type,region,country,subject_focus_code,existing_customer,renewal_due_date,sf_account_owner
+ACCXAJI0Y,United Arab Emirates Consortium 107,Consortium,Middle East & Africa,United Arab Emirates,MED,True,2025-12-14,Alice Smith
+ACCBHSAHX,Egypt College 122,College,Middle East & Africa,Egypt,FAS,False,2025-08-06,Elena Rossi
+ACCK51FPK,Poland Public Library 88,Public Library,Europe,Poland,LIT,True,2025-01-22,Alice Smith
+ACCNMMJBQ,Ireland University 131,University,UK & Ireland,Ireland,FIL,True,2025-02-22,Chloe Wu
+ACC3W5UZB,Poland Public Library 294,Public Library,Europe,Poland,LIT,True,2025-12-21,Ben Jones
+ACC5NQ4FM,Argentina University 161,University,Latin America,Argentina,PER,True,2025-12-29,Elena Rossi
+ACC0FN9XU,Argentina University 236,University,Latin America,Argentina,REL,True,2025-07-11,Alice Smith
+ACC2OC6UZ,Sweden School 170,School,Europe,Sweden,MED,True,2025-07-11,Daniel Green
+ACCFF0T0P,Egypt Public Library 271,Public Library,Middle East & Africa,Egypt,REL,True,2025-12-22,Ben Jones
+ACCSDBDW2,Singapore University 51,University,APAC,Singapore,MED,True,2025-10-14,Daniel Green
+ACCVQJT7Y,Ireland Public Library 131,Public Library,UK & Ireland,Ireland,LIT,True,2025-12-25,Chloe Wu
+ACCPQ85JS,Netherlands University 167,University,Europe,Netherlands,PHA,False,2025-09-06,Elena Rossi
+ACCVF1T2T,Ireland School 14,School,UK & Ireland,Ireland,HIS,True,2025-12-10,Alice Smith
+ACC753LC5,United Kingdom School 53,School,UK & Ireland,United Kingdom,LIT,False,2025-04-22,Elena Rossi
+ACC1ERTJ5,New Zealand Consortium 264,Consortium,APAC,New Zealand,REL,True,2025-03-29,Chloe Wu
+ACCOYN6QI,Ireland University 50,University,UK & Ireland,Ireland,FIL,True,2025-11-28,Ben Jones
+ACCVAZCCB,United States Consortium 54,Consortium,North America,United States,REL,True,2025-04-24,Chloe Wu
+ACCYHE7UR,South Korea College 191,College,APAC,South Korea,LIT,True,2025-03-09,Alice Smith
+ACCXMO5BX,Brazil University 202,University,Latin America,Brazil,MED,False,2025-06-14,Chloe Wu
+ACC2DGTFG,New Zealand University 271,University,APAC,New Zealand,FAS,False,2025-08-07,Elena Rossi
+ACCDXTAD1,France School 190,School,Europe,France,FAS,True,2025-03-13,Daniel Green
+ACCHOCN9J,Japan School 53,School,APAC,Japan,FIL,True,2025-05-22,Daniel Green
+ACCFK8UT0,United Kingdom Consortium 188,Consortium,UK & Ireland,United Kingdom,FAS,True,2025-12-19,Elena Rossi
+ACC7TCS4C,United Kingdom School 15,School,UK & Ireland,United Kingdom,LIT,True,2025-02-21,Elena Rossi
+ACCIVWPVS,United States Public Library 9,Public Library,North America,United States,REL,True,2025-01-06,Chloe Wu
+ACCOYKL1C,Singapore Consortium 63,Consortium,APAC,Singapore,LIT,False,2025-03-14,Alice Smith
+ACCTSEMCI,United States School 163,School,North America,United States,FIL,False,2025-09-16,Chloe Wu
+ACCW9XA3K,Brazil College 231,College,Latin America,Brazil,PHA,False,2025-08-10,Alice Smith
+ACC60FKHM,Argentina Consortium 201,Consortium,Latin America,Argentina,FAS,True,2025-11-30,Chloe Wu
+ACC64DPJA,Sweden Public Library 48,Public Library,Europe,Sweden,PER,True,2025-05-01,Daniel Green
+ACCTPAC56,United Arab Emirates Public Library 293,Public Library,Middle East & Africa,United Arab Emirates,FIL,True,2025-09-02,Ben Jones
+ACCPBN78B,United States College 35,College,North America,United States,LIT,False,2025-08-21,Chloe Wu
+ACC25OWF7,Poland College 131,College,Europe,Poland,MED,True,2025-02-13,Alice Smith
+ACCG72OY0,Spain College 255,College,Europe,Spain,LIT,False,2025-07-24,Daniel Green
+ACC54I3QK,France University 207,University,Europe,France,REL,True,2025-01-15,Daniel Green
+ACCL58KXO,South Africa University 179,University,Middle East & Africa,South Africa,LIT,True,2025-01-10,Chloe Wu
+ACCG8JDP0,Canada Consortium 52,Consortium,North America,Canada,FIL,True,2025-08-21,Alice Smith
+ACCNUJZA7,Saudi Arabia Public Library 231,Public Library,Middle East & Africa,Saudi Arabia,MED,True,2025-09-11,Alice Smith
+ACC87WXE6,South Africa School 36,School,Middle East & Africa,South Africa,ANT,True,2025-10-03,Daniel Green
+ACCZTGXN0,Netherlands Consortium 243,Consortium,Europe,Netherlands,PHA,False,2025-08-07,Daniel Green
+ACCTAKPUX,South Korea School 45,School,APAC,South Korea,REL,True,2025-12-06,Elena Rossi
+ACCR62GDS,Colombia Public Library 284,Public Library,Latin America,Colombia,LIT,True,2025-02-08,Ben Jones
+ACCYIHAIR,Ireland School 286,School,UK & Ireland,Ireland,REL,False,2025-03-10,Daniel Green
+ACCRIXA11,Ireland College 231,College,UK & Ireland,Ireland,PER,False,2025-04-29,Elena Rossi
+ACCQU7EEQ,South Africa School 283,School,Middle East & Africa,South Africa,FIL,False,2025-04-10,Daniel Green
+ACC3T60RJ,Poland Public Library 233,Public Library,Europe,Poland,FIL,True,2025-10-26,Daniel Green
+ACCWJCKJL,United Arab Emirates College 137,College,Middle East & Africa,United Arab Emirates,PER,True,2025-03-02,Ben Jones
+ACCNFHOLQ,United Kingdom School 234,School,UK & Ireland,United Kingdom,MED,True,2025-09-10,Elena Rossi
+ACC8A5UR7,Canada School 160,School,North America,Canada,FIL,True,2025-12-11,Elena Rossi
+ACC26RJRN,Chile College 113,College,Latin America,Chile,FAS,True,2025-09-14,Ben Jones
+ACC9T6VXD,New Zealand School 268,School,APAC,New Zealand,PER,True,2025-04-03,Alice Smith
+ACCJLQM5K,Japan University 113,University,APAC,Japan,FAS,True,2025-07-01,Alice Smith
+ACC0B8IC8,United Kingdom College 187,College,UK & Ireland,United Kingdom,REL,True,2025-12-31,Alice Smith
+ACCWIRE8Q,Canada College 54,College,North America,Canada,LIT,True,2025-07-03,Ben Jones
+ACC8DALY8,India College 126,College,APAC,India,LIT,True,2025-05-06,Elena Rossi
+ACCYWD14V,United Kingdom Public Library 160,Public Library,UK & Ireland,United Kingdom,FIL,True,2025-06-28,Daniel Green
+ACCXCXAPR,Japan School 203,School,APAC,Japan,PER,True,2025-08-05,Daniel Green
+ACCGSXW71,South Korea Consortium 294,Consortium,APAC,South Korea,PHA,True,2025-03-30,Chloe Wu
+ACC43D5IQ,Egypt Public Library 198,Public Library,Middle East & Africa,Egypt,HIS,True,2025-08-19,Daniel Green
+ACC4GH2M5,Argentina Consortium 144,Consortium,Latin America,Argentina,HIS,True,2025-10-25,Elena Rossi
+ACC8DZR1Y,Chile School 259,School,Latin America,Chile,HIS,False,2025-04-28,Alice Smith
+ACCKOIXNT,Canada Consortium 147,Consortium,North America,Canada,ANT,True,2025-09-05,Chloe Wu
+ACCZJJEGE,Saudi Arabia College 128,College,Middle East & Africa,Saudi Arabia,REL,True,2025-02-05,Daniel Green
+ACCJV1V93,United States Public Library 267,Public Library,North America,United States,PER,True,2025-11-02,Chloe Wu
+ACCATJ9TZ,Sweden School 151,School,Europe,Sweden,LIT,True,2025-02-11,Alice Smith
+ACCUQPGB7,Australia University 263,University,APAC,Australia,MED,True,2025-09-11,Daniel Green
+ACCCWBFUK,Germany Consortium 60,Consortium,Europe,Germany,MED,True,2025-10-26,Elena Rossi
+ACCVW1N6K,Egypt Public Library 254,Public Library,Middle East & Africa,Egypt,HIS,True,2025-12-30,Elena Rossi
+ACC8D1WJC,France Consortium 9,Consortium,Europe,France,LIT,False,2025-11-25,Ben Jones
+ACCAQVKIZ,Chile University 208,University,Latin America,Chile,REL,True,2025-09-13,Chloe Wu
+ACC2WX7PT,Mexico Public Library 120,Public Library,Latin America,Mexico,PER,False,2025-11-20,Alice Smith
+ACCC2V37P,India Public Library 113,Public Library,APAC,India,MED,False,2025-11-07,Chloe Wu
+ACCSRCBPL,United States University 254,University,North America,United States,REL,True,2025-11-24,Elena Rossi
+ACCVA13U1,Italy Consortium 99,Consortium,Europe,Italy,FAS,True,2025-02-07,Chloe Wu
+ACCGVWRDM,Canada University 194,University,North America,Canada,PER,False,2025-04-14,Chloe Wu
+ACCORXO1B,Ireland Public Library 169,Public Library,UK & Ireland,Ireland,ANT,True,2025-08-26,Alice Smith
+ACC8OS9XT,Australia College 277,College,APAC,Australia,FIL,True,2025-01-07,Chloe Wu
+ACCWRPBJE,Canada School 135,School,North America,Canada,LIT,True,2025-05-14,Alice Smith
+ACC9VIFTT,United Kingdom University 176,University,UK & Ireland,United Kingdom,FAS,False,2025-04-23,Alice Smith
+ACCXF7KZO,South Korea College 22,College,APAC,South Korea,FAS,True,2025-05-15,Elena Rossi
+ACCFGV0EC,Japan Consortium 51,Consortium,APAC,Japan,PHA,True,2025-12-22,Alice Smith
+ACCKKV9RF,Egypt Public Library 226,Public Library,Middle East & Africa,Egypt,ANT,False,2025-08-19,Elena Rossi
+ACC1N759I,New Zealand School 147,School,APAC,New Zealand,HIS,True,2025-08-24,Chloe Wu
+ACC0Z3NX3,Italy University 17,University,Europe,Italy,PER,True,2025-10-08,Elena Rossi
+ACC8LD4D6,United Kingdom School 46,School,UK & Ireland,United Kingdom,PER,False,2025-06-21,Alice Smith
+ACCQ8MYX4,Colombia School 233,School,Latin America,Colombia,ANT,False,2025-05-16,Daniel Green
+ACC5BCW79,Brazil School 181,School,Latin America,Brazil,LIT,False,2025-05-01,Alice Smith
+ACCPY6B2K,Canada College 116,College,North America,Canada,REL,True,2025-12-24,Elena Rossi
+ACCOYGGVN,Mexico School 161,School,Latin America,Mexico,PER,True,2025-05-21,Ben Jones
+ACCQJJA26,Colombia College 281,College,Latin America,Colombia,LIT,True,2025-03-03,Daniel Green
+ACC89K8YQ,United States School 174,School,North America,United States,FAS,True,2025-11-05,Alice Smith
+ACCIUU9K9,Chile Public Library 151,Public Library,Latin America,Chile,HIS,True,2025-08-13,Elena Rossi
+ACC529603,United States Consortium 273,Consortium,North America,United States,ANT,True,2025-07-09,Ben Jones
+ACCWWYZX4,Brazil University 246,University,Latin America,Brazil,PHA,False,2025-02-19,Daniel Green
+ACCBNE6LO,France Consortium 247,Consortium,Europe,France,ANT,True,2025-04-18,Elena Rossi
+ACCSJF678,Canada University 13,University,North America,Canada,FAS,True,2025-04-04,Alice Smith
+ACCF84098,South Africa University 36,University,Middle East & Africa,South Africa,MED,True,2025-01-02,Alice Smith
+ACCJEN0JN,Argentina University 142,University,Latin America,Argentina,REL,False,2025-08-26,Daniel Green
+ACCA5U6HC,India Public Library 92,Public Library,APAC,India,MED,False,2025-05-04,Alice Smith
+ACCF8KRD5,Italy School 51,School,Europe,Italy,ANT,True,2025-06-10,Elena Rossi
+ACCP0FODR,Japan University 125,University,APAC,Japan,ANT,True,2025-07-18,Ben Jones
+ACCP84DYT,Argentina University 180,University,Latin America,Argentina,MED,False,2025-11-11,Chloe Wu
+ACCGE4QXX,United Arab Emirates University 101,University,Middle East & Africa,United Arab Emirates,ANT,True,2025-04-21,Ben Jones
+ACC92H3TV,Spain College 108,College,Europe,Spain,HIS,True,2025-10-09,Chloe Wu
+ACC4FEJGX,United Kingdom University 47,University,UK & Ireland,United Kingdom,ANT,True,2025-02-01,Ben Jones
+ACCVAJEPE,Ireland School 144,School,UK & Ireland,Ireland,ANT,True,2025-02-20,Elena Rossi
+ACCVQHW06,Colombia Public Library 158,Public Library,Latin America,Colombia,FAS,False,2025-07-08,Alice Smith
+ACCCROYR6,United Kingdom Public Library 275,Public Library,UK & Ireland,United Kingdom,PER,True,2025-05-26,Alice Smith
+ACCEWVZNV,Canada Consortium 229,Consortium,North America,Canada,MED,True,2025-01-29,Alice Smith
+ACC2EX5T5,South Korea College 127,College,APAC,South Korea,MED,True,2025-01-30,Chloe Wu
+ACC3O0LLJ,Sweden School 58,School,Europe,Sweden,LIT,True,2025-05-30,Alice Smith
+ACC3DD03U,South Africa University 96,University,Middle East & Africa,South Africa,MED,False,2025-06-11,Chloe Wu
+ACC57P6BK,Canada University 237,University,North America,Canada,FIL,True,2025-09-18,Ben Jones
+ACCFR4MUE,United States School 192,School,North America,United States,FIL,True,2025-12-15,Elena Rossi
+ACCWXA73J,Spain Public Library 247,Public Library,Europe,Spain,ANT,True,2025-08-12,Chloe Wu
+ACCA5UOFW,United Kingdom Consortium 86,Consortium,UK & Ireland,United Kingdom,REL,True,2025-07-26,Daniel Green
+ACCPMNZ1U,United Kingdom College 69,College,UK & Ireland,United Kingdom,PER,True,2025-02-12,Elena Rossi
+ACCBCPPVO,Poland Consortium 204,Consortium,Europe,Poland,LIT,True,2025-04-24,Chloe Wu
+ACCPKYRYB,Singapore University 39,University,APAC,Singapore,HIS,True,2025-10-06,Ben Jones
+ACCKHEJLA,Chile College 23,College,Latin America,Chile,PER,True,2025-06-19,Daniel Green
+ACCTIUYMO,Brazil School 100,School,Latin America,Brazil,HIS,True,2025-12-13,Daniel Green
+ACC75UUZP,Ireland University 250,University,UK & Ireland,Ireland,ANT,True,2025-05-17,Ben Jones
+ACC2W37D4,Italy Consortium 4,Consortium,Europe,Italy,MED,False,2025-07-02,Elena Rossi
+ACCC50H2C,Brazil Consortium 258,Consortium,Latin America,Brazil,FIL,True,2025-12-11,Ben Jones
+ACC6M033I,Spain College 152,College,Europe,Spain,PER,True,2025-08-02,Elena Rossi
+ACCF1C8WQ,Egypt Consortium 33,Consortium,Middle East & Africa,Egypt,ANT,True,2025-07-29,Chloe Wu
+ACCFCPKJC,United Arab Emirates Public Library 101,Public Library,Middle East & Africa,United Arab Emirates,FAS,True,2025-07-19,Daniel Green
+ACCBNKX9D,Egypt School 168,School,Middle East & Africa,Egypt,FIL,True,2025-10-27,Alice Smith
+ACCQ3XLRF,Ireland University 12,University,UK & Ireland,Ireland,ANT,False,2025-03-13,Alice Smith
+ACCSGIPPS,Spain Public Library 242,Public Library,Europe,Spain,PHA,True,2025-01-07,Daniel Green
+ACCOMV2XC,Ireland Public Library 264,Public Library,UK & Ireland,Ireland,PHA,True,2025-01-26,Elena Rossi
+ACC5MUFM8,Chile College 115,College,Latin America,Chile,LIT,True,2025-09-06,Chloe Wu
+ACCUXLEZ8,Colombia University 114,University,Latin America,Colombia,MED,True,2025-02-13,Elena Rossi
+ACCNNGH8R,France College 217,College,Europe,France,LIT,True,2025-11-17,Chloe Wu
+ACC4D145B,United States Consortium 192,Consortium,North America,United States,MED,False,2025-04-13,Ben Jones
+ACCF313FP,Japan College 36,College,APAC,Japan,FAS,True,2025-09-25,Elena Rossi
+ACCK0QTL3,New Zealand Public Library 152,Public Library,APAC,New Zealand,FAS,True,2025-10-11,Daniel Green
+ACC12SPFH,Saudi Arabia Public Library 268,Public Library,Middle East & Africa,Saudi Arabia,HIS,False,2025-07-25,Daniel Green
+ACC5TD44K,Spain School 217,School,Europe,Spain,FIL,True,2025-10-02,Ben Jones
+ACC3D6357,Australia School 62,School,APAC,Australia,FIL,True,2025-05-18,Chloe Wu
+ACCI9NB74,Argentina College 187,College,Latin America,Argentina,PER,True,2025-05-23,Alice Smith
+ACCK3ZEZQ,United Kingdom University 233,University,UK & Ireland,United Kingdom,PHA,True,2025-01-20,Ben Jones
+ACC4T0SEK,United States University 284,University,North America,United States,REL,False,2025-05-10,Daniel Green
+ACCXWC4RT,Colombia Consortium 144,Consortium,Latin America,Colombia,REL,False,2025-12-13,Ben Jones
+ACCKAMUGY,South Africa University 25,University,Middle East & Africa,South Africa,FIL,True,2025-04-18,Elena Rossi
+ACCS9TOQW,Canada University 53,University,North America,Canada,ANT,True,2025-03-19,Alice Smith
+ACCM0W10L,Ireland Consortium 109,Consortium,UK & Ireland,Ireland,ANT,False,2025-10-16,Ben Jones
+ACC3Y9RGE,Chile University 223,University,Latin America,Chile,PHA,False,2025-12-22,Ben Jones
+ACCBHB7S9,Egypt Public Library 221,Public Library,Middle East & Africa,Egypt,HIS,True,2025-09-27,Ben Jones
+ACCK5BXJ2,South Korea School 76,School,APAC,South Korea,MED,True,2025-02-12,Chloe Wu
+ACC9RR7S2,Chile University 253,University,Latin America,Chile,MED,True,2025-11-02,Elena Rossi
+ACC9GKDLK,Singapore School 168,School,APAC,Singapore,PER,False,2025-06-05,Daniel Green
+ACCMB5M9J,United Kingdom School 122,School,UK & Ireland,United Kingdom,ANT,True,2025-10-27,Elena Rossi
+ACC2Y8FV2,United Kingdom University 136,University,UK & Ireland,United Kingdom,REL,True,2025-07-07,Chloe Wu
+ACCN8BFQN,Australia Consortium 145,Consortium,APAC,Australia,PER,True,2025-05-16,Elena Rossi
+ACCNLK8AG,Egypt Consortium 132,Consortium,Middle East & Africa,Egypt,LIT,False,2025-12-26,Chloe Wu
+ACC1ZHWY9,Germany College 275,College,Europe,Germany,LIT,True,2025-09-16,Daniel Green
+ACCGZ9389,Argentina University 91,University,Latin America,Argentina,FIL,False,2025-07-23,Elena Rossi
+ACCKKFZZG,United States University 126,University,North America,United States,REL,True,2025-05-01,Ben Jones
+ACCIRMUQ9,Netherlands University 220,University,Europe,Netherlands,LIT,True,2025-01-05,Chloe Wu
+ACCOZROOU,Spain University 1,University,Europe,Spain,FAS,True,2025-09-28,Daniel Green
+ACCYM52XG,Italy Consortium 191,Consortium,Europe,Italy,HIS,True,2025-03-28,Alice Smith
+ACCSKF7I8,South Africa University 117,University,Middle East & Africa,South Africa,PHA,True,2025-01-31,Ben Jones
+ACCWTEKTS,Netherlands Consortium 160,Consortium,Europe,Netherlands,PER,False,2025-01-05,Ben Jones
+ACCXZV4U3,United Kingdom University 80,University,UK & Ireland,United Kingdom,PHA,True,2025-04-28,Ben Jones
+ACC1OXRWK,Canada College 229,College,North America,Canada,MED,True,2025-12-29,Chloe Wu
+ACCQYFOQM,Spain Public Library 47,Public Library,Europe,Spain,ANT,True,2025-09-11,Daniel Green
+ACCENULQJ,France University 1,University,Europe,France,HIS,True,2025-09-11,Chloe Wu
+ACC85P863,South Africa College 144,College,Middle East & Africa,South Africa,PER,True,2025-08-02,Daniel Green
+ACC9Q5RDO,New Zealand College 224,College,APAC,New Zealand,ANT,False,2025-12-01,Alice Smith
+ACCBR5XQT,Ireland College 156,College,UK & Ireland,Ireland,PHA,True,2025-05-25,Chloe Wu
+ACC1NOUHT,Ireland Consortium 164,Consortium,UK & Ireland,Ireland,FAS,True,2025-03-03,Elena Rossi
+ACCK9YE9O,Canada College 178,College,North America,Canada,REL,True,2025-05-09,Elena Rossi
+ACCSSBELR,New Zealand Consortium 228,Consortium,APAC,New Zealand,FIL,True,2025-05-12,Ben Jones
+ACCLWF90K,Canada Consortium 145,Consortium,North America,Canada,PHA,False,2025-09-12,Daniel Green
+ACC3NY9V2,Brazil Consortium 220,Consortium,Latin America,Brazil,FAS,True,2025-05-31,Chloe Wu
+ACC821UZV,Netherlands Consortium 35,Consortium,Europe,Netherlands,MED,True,2025-02-18,Ben Jones
+ACC3IUZGP,New Zealand School 256,School,APAC,New Zealand,REL,False,2025-12-13,Daniel Green
+ACCSWQ40Z,Saudi Arabia Consortium 10,Consortium,Middle East & Africa,Saudi Arabia,ANT,True,2025-12-02,Daniel Green
+ACCSLG6MM,Argentina Consortium 5,Consortium,Latin America,Argentina,FAS,False,2025-11-13,Ben Jones
+ACC8KK791,Mexico School 65,School,Latin America,Mexico,ANT,True,2025-05-18,Daniel Green
+ACCM72JEY,South Korea Public Library 267,Public Library,APAC,South Korea,PER,True,2025-12-26,Chloe Wu
+ACCB8C7X0,France Consortium 283,Consortium,Europe,France,PHA,True,2025-05-20,Elena Rossi
+ACCZEWVIY,Saudi Arabia College 105,College,Middle East & Africa,Saudi Arabia,HIS,True,2025-01-24,Alice Smith
+ACCOZD1AT,Italy School 6,School,Europe,Italy,FAS,True,2025-04-10,Ben Jones
+ACC1KKC1X,Netherlands University 133,University,Europe,Netherlands,PER,True,2025-07-15,Daniel Green
+ACC5G79OR,Argentina University 53,University,Latin America,Argentina,HIS,False,2025-07-22,Chloe Wu
+ACCUD9K9T,New Zealand Consortium 145,Consortium,APAC,New Zealand,FAS,False,2025-11-07,Chloe Wu
+ACCGEFQJG,Argentina Public Library 1,Public Library,Latin America,Argentina,REL,True,2025-03-16,Ben Jones
+ACCVWOPLO,United Kingdom College 288,College,UK & Ireland,United Kingdom,FAS,False,2025-08-10,Chloe Wu
+ACC7ANQJL,United Arab Emirates Public Library 39,Public Library,Middle East & Africa,United Arab Emirates,ANT,True,2025-04-09,Ben Jones
+ACCCELOS6,Argentina University 118,University,Latin America,Argentina,PHA,True,2025-07-09,Chloe Wu
+ACCWHEF0V,India Consortium 54,Consortium,APAC,India,FAS,False,2025-04-23,Elena Rossi
+ACC231YV2,Egypt Consortium 251,Consortium,Middle East & Africa,Egypt,ANT,False,2025-02-02,Alice Smith
+ACC7E36HT,Spain Consortium 207,Consortium,Europe,Spain,FAS,True,2025-02-18,Alice Smith
+ACCYZR6QC,Netherlands School 75,School,Europe,Netherlands,FAS,False,2025-08-22,Elena Rossi
+ACCCQ30O3,Mexico Consortium 252,Consortium,Latin America,Mexico,LIT,True,2025-02-19,Alice Smith
+ACCPZTC69,Australia Public Library 286,Public Library,APAC,Australia,MED,False,2025-08-10,Ben Jones
+ACC119XP9,South Korea School 249,School,APAC,South Korea,MED,True,2025-02-03,Alice Smith
+ACCYXTXMG,Egypt Consortium 30,Consortium,Middle East & Africa,Egypt,PER,True,2025-10-14,Ben Jones
+ACC419QZP,New Zealand College 133,College,APAC,New Zealand,FAS,True,2025-11-11,Chloe Wu
+ACCFG51BX,United Arab Emirates College 273,College,Middle East & Africa,United Arab Emirates,REL,False,2025-06-17,Alice Smith
+ACCDBVZB0,South Korea College 34,College,APAC,South Korea,FIL,True,2025-06-17,Ben Jones
+ACC11F9I6,South Africa Consortium 126,Consortium,Middle East & Africa,South Africa,ANT,True,2025-05-07,Ben Jones
+ACCKFXHKC,Saudi Arabia School 111,School,Middle East & Africa,Saudi Arabia,FIL,True,2025-03-29,Daniel Green
+ACCBMXNSZ,New Zealand Public Library 95,Public Library,APAC,New Zealand,MED,True,2025-02-16,Ben Jones
+ACC1R4KZ3,Ireland School 184,School,UK & Ireland,Ireland,FIL,True,2025-09-12,Elena Rossi
+ACCEIHX74,United Kingdom University 155,University,UK & Ireland,United Kingdom,PHA,True,2025-11-16,Daniel Green
+ACCYV5G10,Saudi Arabia School 122,School,Middle East & Africa,Saudi Arabia,REL,True,2025-03-04,Chloe Wu
+ACCK6HG00,New Zealand Consortium 92,Consortium,APAC,New Zealand,REL,True,2025-10-27,Daniel Green
+ACC6T1NTM,Canada Consortium 1,Consortium,North America,Canada,FAS,True,2025-01-12,Daniel Green
+ACCD9Q46N,Australia Consortium 46,Consortium,APAC,Australia,REL,True,2025-05-10,Ben Jones
+ACCATVZKH,Italy Consortium 73,Consortium,Europe,Italy,REL,True,2025-07-03,Daniel Green
+ACCT7M1R0,Chile School 214,School,Latin America,Chile,PER,True,2025-06-25,Chloe Wu
+ACCGZR7TX,United Kingdom University 48,University,UK & Ireland,United Kingdom,HIS,True,2025-11-15,Alice Smith
+ACCO4IZAS,United States Consortium 257,Consortium,North America,United States,FAS,True,2025-04-12,Daniel Green
+ACCATOAZT,United States Consortium 180,Consortium,North America,United States,MED,True,2025-08-07,Ben Jones
+ACCDDFGS3,Canada University 214,University,North America,Canada,ANT,True,2025-05-16,Daniel Green
+ACCQIZK3C,Brazil University 78,University,Latin America,Brazil,MED,True,2025-10-05,Daniel Green
+ACCNRWZC4,Argentina Consortium 14,Consortium,Latin America,Argentina,LIT,True,2025-09-30,Elena Rossi
+ACC7I6YUJ,Ireland Consortium 3,Consortium,UK & Ireland,Ireland,HIS,True,2025-02-18,Ben Jones
+ACC7L8V1Z,Australia Public Library 239,Public Library,APAC,Australia,PER,False,2025-07-06,Elena Rossi
+ACCI4O6L1,Poland University 294,University,Europe,Poland,FIL,True,2025-11-13,Chloe Wu
+ACCBP4M18,Japan University 119,University,APAC,Japan,PHA,True,2025-03-30,Daniel Green
+ACCRM7PYX,Ireland College 273,College,UK & Ireland,Ireland,LIT,True,2025-01-08,Alice Smith
+ACCJN2FOM,United Kingdom Public Library 25,Public Library,UK & Ireland,United Kingdom,FAS,True,2025-04-30,Chloe Wu
+ACC1DDPUS,United Kingdom University 68,University,UK & Ireland,United Kingdom,ANT,False,2025-08-05,Elena Rossi
+ACCDVLNKN,United Kingdom Consortium 146,Consortium,UK & Ireland,United Kingdom,FIL,True,2025-08-25,Ben Jones
+ACCYGJJFG,Canada Public Library 34,Public Library,North America,Canada,FAS,True,2025-07-16,Alice Smith
+ACCN7ZRWQ,Spain University 236,University,Europe,Spain,MED,True,2025-08-03,Chloe Wu
+ACC4N5PP3,Colombia College 6,College,Latin America,Colombia,PHA,True,2025-04-14,Chloe Wu
+ACCVZRGOL,Chile Consortium 229,Consortium,Latin America,Chile,REL,False,2025-08-10,Chloe Wu
+ACCN3OEUV,Saudi Arabia Consortium 277,Consortium,Middle East & Africa,Saudi Arabia,HIS,False,2025-01-03,Daniel Green
+ACC7H23C4,India School 4,School,APAC,India,PER,True,2025-03-31,Chloe Wu
+ACCIXZ2C9,Singapore School 95,School,APAC,Singapore,FIL,False,2025-02-02,Elena Rossi
+ACC75PB8Z,United Arab Emirates University 243,University,Middle East & Africa,United Arab Emirates,REL,True,2025-11-04,Chloe Wu
+ACCFWUXX8,Canada University 223,University,North America,Canada,HIS,True,2025-09-12,Alice Smith
+ACCJSSUUQ,South Korea Consortium 75,Consortium,APAC,South Korea,FIL,False,2025-07-30,Ben Jones
+ACCMADO8E,Mexico Public Library 94,Public Library,Latin America,Mexico,PHA,False,2025-10-26,Chloe Wu
+ACCQHRRPZ,United States Public Library 194,Public Library,North America,United States,HIS,True,2025-09-02,Alice Smith
+ACCAMD270,Saudi Arabia Consortium 173,Consortium,Middle East & Africa,Saudi Arabia,PER,True,2025-07-28,Chloe Wu
+ACCU8IOGX,South Korea University 118,University,APAC,South Korea,REL,False,2025-03-10,Daniel Green
+ACCVNZH13,United Kingdom Consortium 20,Consortium,UK & Ireland,United Kingdom,PER,False,2025-03-14,Chloe Wu
+ACCLQJ5SX,Egypt Consortium 90,Consortium,Middle East & Africa,Egypt,MED,True,2025-02-11,Elena Rossi
+ACCEMQGY2,United Arab Emirates College 139,College,Middle East & Africa,United Arab Emirates,ANT,False,2025-02-01,Alice Smith
+ACCIENFNV,Egypt School 259,School,Middle East & Africa,Egypt,PER,False,2025-04-28,Daniel Green
+ACCWYX9TR,France Public Library 10,Public Library,Europe,France,FAS,True,2025-05-03,Elena Rossi
+ACCBMAE38,Egypt School 13,School,Middle East & Africa,Egypt,FAS,True,2025-07-20,Daniel Green
+ACCZPGU2H,Ireland College 101,College,UK & Ireland,Ireland,FIL,True,2025-02-02,Chloe Wu
+ACCGQ01TE,Ireland Consortium 38,Consortium,UK & Ireland,Ireland,ANT,True,2025-02-12,Elena Rossi
+ACC3BZT9D,Mexico Public Library 69,Public Library,Latin America,Mexico,HIS,True,2025-05-08,Daniel Green
+ACCJ5D5E3,Poland Consortium 137,Consortium,Europe,Poland,ANT,False,2025-12-19,Elena Rossi
+ACCWFFHHC,Canada Consortium 1,Consortium,North America,Canada,FIL,True,2025-05-19,Ben Jones
+ACCLZKJ49,Brazil College 267,College,Latin America,Brazil,MED,False,2025-07-29,Alice Smith
+ACC95E5IZ,Poland School 286,School,Europe,Poland,FAS,False,2025-03-15,Ben Jones
+ACCUJOQW5,Ireland Consortium 78,Consortium,UK & Ireland,Ireland,PHA,False,2025-03-10,Chloe Wu
+ACCQRU54D,India Public Library 237,Public Library,APAC,India,LIT,True,2025-05-11,Elena Rossi
+ACCO83RLK,Saudi Arabia Consortium 295,Consortium,Middle East & Africa,Saudi Arabia,FAS,True,2025-09-07,Chloe Wu
+ACC61BW4A,Italy School 125,School,Europe,Italy,HIS,False,2025-11-25,Daniel Green
+ACCHYEXF7,United States Public Library 143,Public Library,North America,United States,PHA,True,2025-09-30,Alice Smith
+ACCN6FOKZ,Italy University 104,University,Europe,Italy,LIT,True,2025-05-10,Alice Smith
+ACCHCVSQA,United States School 198,School,North America,United States,PER,True,2025-07-18,Daniel Green
+ACCCN0DL5,Italy College 42,College,Europe,Italy,PER,False,2025-08-18,Alice Smith
+ACCTAXP0W,Italy Consortium 157,Consortium,Europe,Italy,FAS,True,2025-10-17,Ben Jones
+ACCDD1VN8,United States College 157,College,North America,United States,PHA,True,2025-09-28,Alice Smith
+ACCIVZK7A,Argentina College 289,College,Latin America,Argentina,FIL,True,2025-04-24,Elena Rossi
+ACCS0KB68,South Korea University 10,University,APAC,South Korea,REL,True,2025-07-28,Daniel Green
+ACCWC5AML,Singapore School 118,School,APAC,Singapore,ANT,True,2025-10-03,Elena Rossi
+ACCY181AC,United States University 228,University,North America,United States,HIS,False,2025-02-10,Daniel Green
+ACCSWSOZC,Saudi Arabia Public Library 15,Public Library,Middle East & Africa,Saudi Arabia,LIT,True,2025-08-09,Chloe Wu
+ACCC79FLV,Brazil Public Library 47,Public Library,Latin America,Brazil,MED,False,2025-02-24,Ben Jones
+ACCCDPQVL,Mexico University 95,University,Latin America,Mexico,HIS,True,2025-10-09,Ben Jones
+ACCZF8S2Z,Spain College 282,College,Europe,Spain,PHA,True,2025-07-26,Alice Smith
+ACC1B3JCZ,United Arab Emirates School 11,School,Middle East & Africa,United Arab Emirates,FAS,True,2025-05-07,Elena Rossi
+ACCMRUNJD,United Arab Emirates College 134,College,Middle East & Africa,United Arab Emirates,FIL,False,2025-05-06,Alice Smith
+ACCB5IQNF,Ireland College 218,College,UK & Ireland,Ireland,ANT,True,2025-06-18,Ben Jones
+ACCOZJCNS,United Kingdom College 111,College,UK & Ireland,United Kingdom,FIL,True,2025-07-04,Alice Smith
+ACC8CQK4L,Egypt University 133,University,Middle East & Africa,Egypt,ANT,False,2025-08-05,Ben Jones
+ACCK20IN8,Sweden Consortium 106,Consortium,Europe,Sweden,REL,False,2025-09-16,Ben Jones
+ACCAOIM45,United States School 51,School,North America,United States,PHA,False,2025-05-17,Alice Smith
+ACCH9P89F,United States University 214,University,North America,United States,REL,False,2025-12-08,Elena Rossi
+ACCO6Q0US,Chile University 101,University,Latin America,Chile,HIS,False,2025-02-14,Daniel Green
+ACCXEK47O,Argentina Public Library 182,Public Library,Latin America,Argentina,FAS,False,2025-11-03,Chloe Wu
+ACCI7E1DD,South Korea Public Library 55,Public Library,APAC,South Korea,MED,False,2025-05-02,Alice Smith
+ACCT8HLJE,Poland Public Library 137,Public Library,Europe,Poland,HIS,True,2025-08-10,Ben Jones
+ACC4LDIMS,Argentina Public Library 154,Public Library,Latin America,Argentina,PER,True,2025-10-15,Alice Smith
+ACC84UTDD,Germany University 25,University,Europe,Germany,HIS,True,2025-05-26,Ben Jones
+ACCE3NWXU,United States University 210,University,North America,United States,LIT,False,2025-12-03,Ben Jones
+ACC6PE63L,Ireland University 128,University,UK & Ireland,Ireland,PER,True,2025-12-02,Elena Rossi
+ACCP0RNPM,Spain Public Library 179,Public Library,Europe,Spain,FAS,True,2025-06-15,Ben Jones
+ACCBWIKOT,United Kingdom Public Library 180,Public Library,UK & Ireland,United Kingdom,MED,True,2025-07-30,Ben Jones
+ACCPX2I9T,Ireland Public Library 177,Public Library,UK & Ireland,Ireland,FAS,True,2025-11-30,Elena Rossi
+ACC2MULJA,Saudi Arabia University 154,University,Middle East & Africa,Saudi Arabia,PHA,False,2025-04-12,Alice Smith
+ACC3QMVIF,Sweden College 84,College,Europe,Sweden,PHA,True,2025-08-31,Elena Rossi
+ACC37C9H4,Japan College 63,College,APAC,Japan,PER,True,2025-07-23,Ben Jones
+ACCV3Z6BZ,Saudi Arabia Consortium 257,Consortium,Middle East & Africa,Saudi Arabia,REL,False,2025-07-03,Daniel Green
+ACCTGBCVA,Australia Public Library 211,Public Library,APAC,Australia,REL,True,2025-05-26,Ben Jones
+ACCMG25CF,Mexico University 286,University,Latin America,Mexico,FIL,True,2025-06-20,Chloe Wu
+ACC8N7ODK,France School 257,School,Europe,France,FAS,False,2025-08-03,Chloe Wu
+ACCG8Y72I,Saudi Arabia School 194,School,Middle East & Africa,Saudi Arabia,PHA,False,2025-06-15,Chloe Wu

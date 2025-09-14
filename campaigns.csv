@@ -1,0 +1,19 @@
+campaign_id,name,start_date,end_date,target_product_id,target_region,spend_gbp,channel
+CAM001,Bloomsbury Literary Studies Back to School,2024-11-11,2024-12-19,PRD002,UK & Ireland,19052.42,Webinar
+CAM002,Bloomsbury Religion in History Renewals Boost,2025-08-11,2025-10-09,PRD004,Latin America,12931.52,Email
+CAM003,Anthropology Online Spring Push,2025-03-18,2025-05-13,PRD009,North America,14052.85,Conference
+CAM004,Anthropology Online Spring Push,2024-10-10,2024-12-04,PRD009,North America,19099.47,Social
+CAM005,Bloomsbury Religion in History Back to School,2025-06-21,2025-08-06,PRD004,Latin America,16927.45,Social
+CAM006,Anthropology Online Back to School,2024-03-17,2024-04-09,PRD009,Middle East & Africa,18479.02,Email
+CAM007,Bloomsbury History Primary Sources Launch,2025-07-10,2025-08-25,PRD001,Europe,9791.18,Webinar
+CAM008,Fashion Central Renewals Boost,2024-09-27,2024-10-21,PRD007,North America,5568.24,Conference
+CAM009,Drama Online Renewals Boost,2024-04-25,2024-06-04,PRD003,Europe,15249.6,Social
+CAM010,Bloomsbury Literary Studies Back to School,2025-06-05,2025-07-20,PRD002,APAC,5607.45,Email
+CAM011,Classical Studies Archive Renewals Boost,2024-08-12,2024-09-30,PRD006,Latin America,14969.36,Conference
+CAM012,Screen Studies Renewals Boost,2024-02-09,2024-03-25,PRD008,Latin America,8413.83,Conference
+CAM013,Bloomsbury Religion in History Spring Push,2025-04-11,2025-05-20,PRD004,UK & Ireland,17756.03,Webinar
+CAM014,Fashion Central Back to School,2024-02-16,2024-03-01,PRD007,North America,13001.78,Webinar
+CAM015,Classical Studies Archive Renewals Boost,2024-01-01,2024-01-26,PRD006,Middle East & Africa,8659.19,Social
+CAM016,Classical Studies Archive Spring Push,2024-05-18,2024-06-14,PRD006,APAC,9907.48,Paid Search
+CAM017,Drama Online Spring Push,2024-10-28,2024-11-22,PRD003,North America,12452.38,Conference
+CAM018,Bloomsbury History Primary Sources Launch,2024-08-30,2024-09-19,PRD001,UK & Ireland,4221.6,Email
